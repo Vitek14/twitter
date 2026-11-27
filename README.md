@@ -1,5 +1,7 @@
 # Twitter Clone Project
 
+<img width="1894" height="1028" alt="image" src="https://github.com/user-attachments/assets/255864aa-17de-4c1b-85de-d15fc6611cca" />
+
 <div align="center">
   
 [Overview](#overview) | 
